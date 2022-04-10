@@ -21,3 +21,7 @@ You can extract texture from uasset as dds.<br>
 You can inject multiple assets at the same time.<br>
 See here for the details.<br>
 [Advanced Usage · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-tools/wiki/Advanced-Usage)
+
+## Batch Files
+Here is the list of batch files
+[Batch files · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Batch-files)
