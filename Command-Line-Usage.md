@@ -1,0 +1,26 @@
+The tool will use python scripts.<br>
+So you can use them with command line.
+
+```
+python\python.exe src\main.py file [dds] [options]
+```
+- `file`: Input file. The following formats are available.
+  - `.uexp`: Texture asset file. It will work in the same way if you put `.uasset` or `.ubulk`.
+  - `.dds`: DDS file.
+  - `.txt`: File list for [the advanced usage](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Advanced-Usage)
+  - folder: You can also input a folder for [the advanced usage](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Advanced-Usage)
+- `dds`: DDS file. If you specified 2 files for main.py, it will run injection with them no matter which mode you specify.
+- `--mode=*`: The following modes are available.
+  - `copy_uasset`: Copy uasset to workspace. The copied assets will be used for inject mode.
+  - `inject`: Inject a file into the assets in workspace.
+  - `export`: Extract dds from the asset.
+  - `parse`: Just parse files.
+  - `valid`: Check if the tool can handle the asset correctly.
+  - `remove_mipmaps`: Make the asset no mipmaps.
+- `--save_folder=*`: Output path
+- `--version=*`: UE4 version. 4.xx and ff7r are available.
+
+## Example
+```
+python/python.exe src/main.py color.uexp newcolor.dds --save_folder=./injected --verison=4.27
+```
