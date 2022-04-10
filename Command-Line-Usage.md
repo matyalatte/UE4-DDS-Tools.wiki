@@ -12,7 +12,7 @@ python\python.exe src\main.py file [dds] [options]
 - `dds`: DDS file. If you specified 2 files for main.py, it will run injection with them no matter which mode you specify.
 - `--mode=*`: The following modes are available.
   - `copy_uasset`: Copy uasset to workspace. The copied assets will be used for inject mode.
-  - `inject`: Inject a file into the assets in workspace.
+  - `inject`: Inject dds into the assets in workspace.
   - `export`: Extract dds from the asset.
   - `parse`: Just parse files.
   - `valid`: Check if the tool can handle the asset correctly.
