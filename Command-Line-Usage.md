@@ -14,6 +14,7 @@ python\python.exe src\main.py file [dds] [options]
   - `copy_uasset`: Copy uasset to workspace. The copied assets will be used for inject mode.
   - `inject`: Inject dds into the assets in workspace.
   - `export`: Extract dds from the asset.
+  - `check`: Check the UE version of the asset
   - `parse`: Just parse files.
   - `valid`: Check if the tool can handle the asset correctly.
   - `remove_mipmaps`: Make the asset no mipmaps.
