@@ -1,3 +1,10 @@
+The UE4 DDS Tools has three features.
+- Inject any size DDS and any number of mipmaps.
+- Export assets as DDS.
+- Check the UE versions of assets.
+
+On this page, I will introduce you to how to use them.
+
 ## Injection
 You can inject dds into uasset.<br>
 The steps are as follows.
@@ -10,13 +17,28 @@ The steps are as follows.
 
 ![inject](https://user-images.githubusercontent.com/69258547/162618489-eefba300-b40e-4e98-85ea-9694110839a4.png)
 
-## Export as dds
+## Export as DDS
 You can extract texture from uasset as dds.<br>
 The steps are as follows.
-1. Open `./src/config.json` with notepad and edit the version.<br>
-![config.json](https://user-images.githubusercontent.com/69258547/160256947-391f72e1-b7c1-49d2-bdd7-8834c1d6418d.png)
-2. Drop `.uexp` onto `_export_as_dds*.bat`.
-3. A new dds file will be generated in `./exported`.
+1. Run `GUI.exe`.
+2. Select `Export as dds` from `Menu`.
+3. Drop `.uexp` onto the first textbox.
+4. Drop a folder onto the second textbox.
+5. Select UE4 version from the dropdown at the lower left.
+6. Click on the `Export` button.
+
+![export](https://user-images.githubusercontent.com/69258547/163706546-30a54e97-a3e7-4d0e-8c2c-68c88c861514.png)
+
+## Check Version
+You can check which versions are the same format as your assets.<br>
+The steps are as follows.
+1. Run `GUI.exe`.
+2. Select `Check version` from `Menu`.
+3. Drop `.uexp` onto the textbox.
+4. Click on the `Check` button.
+
+![check](https://user-images.githubusercontent.com/69258547/163706653-4532d545-328d-49b3-ad5d-e8505c27eeb5.png)
+
 
 ## Advanced Usage
 You can inject multiple assets at the same time.<br>
