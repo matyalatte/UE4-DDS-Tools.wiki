@@ -1,4 +1,6 @@
-The list of batch files
+Some batch files are not included in the release package.
+If you want to use them, download them from [here](https://github.com/matyalatte/UE4-DDS-Tools/tree/main/bat).
+
 - `1_copy_uasset*.bat`<br>
     Make or clear `./workspace`.<br>
     Then, copy an asset to workspace.
@@ -8,6 +10,9 @@ The list of batch files
     A new asset will be generated in `./injected`.
 
 - `_export_as_dds*.bat`<br>
+    Check the UE version of the asset.<br>
+
+- `_check_version*.bat`<br>
     Export texture assets as dds.<br>
 
 - `_parse*.bat`<br>
