@@ -25,3 +25,4 @@ python\python.exe src\main.py file [dds] [options]
 ```
 python/python.exe src/main.py color.uexp newcolor.dds --save_folder=./injected --verison=4.27
 ```
+This command will inject `newcolor.dds` into `color.uexp` extracted from a UE4.27 game. Then, save the injected asset in `./injected`.<br>
