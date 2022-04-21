@@ -1,5 +1,11 @@
 Some batch files are not included in the release package.<br>
-If you want to use them, download them from [here](https://github.com/matyalatte/UE4-DDS-Tools/tree/main/bat).
+If you want to use them, download them from [here](https://github.com/matyalatte/UE4-DDS-Tools/tree/main/bat).<br>
+<br>
+To run the batch files, you need to specify the UE4 version of your game.<br>
+Open `./src/config.json` with notepad and edit the version.<br>
+`4.xx` and `ff7r` are available.<br>
+![config.json](https://user-images.githubusercontent.com/69258547/160256947-391f72e1-b7c1-49d2-bdd7-8834c1d6418d.png)<br>
+(You can also specify the version with `--version=` option in the batch files. It will overwrite the config.)
 
 - `1_copy_uasset*.bat`<br>
     Make or clear `./workspace`.<br>
