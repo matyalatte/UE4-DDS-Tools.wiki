@@ -11,7 +11,7 @@ But you need to rename dds images to the same name as the assets you want to mod
 2. Put dds images you want to inject in another folder.
 
 3. Rename dds images to the same name as the assets.<br>
-   e.g. If you want to inject `sample.dds` into `abc.uasset`, `abc.uexp`, and `abc.ubluk`, rename `sample.dds` to `abc.dds`.
+   e.g. If you want to inject `sample.dds` into `abc.uasset`, rename `sample.dds` to `abc.dds`.
 
 4. Run `GUI.exe`.
 5. Drop the asset folder onto the first textbox.<br>
@@ -28,9 +28,9 @@ You don't need to rename dds but you need to make a file list.
    The format is as follows.
    ```
    folder path
-   uexp
+   uasset
    dds
-   uexp
+   uasset
    dds
     :
    ```
@@ -38,14 +38,14 @@ You don't need to rename dds but you need to make a file list.
    if the `.txt` is<br>
    ```
    foo/bar/
-   uexp/a.uexp
+   uasset/a.uasset
    dds/d.dds
-   test/ppp.uexp
+   test/ppp.uasset
    b/ttt.dds
    ```
    then DDS tool will inject<br>
-   `foo/bar/dds/d.dds` into `foo/bar/uexp/a.uexp`<br>
-   `foo/bar/b/ttt.dds` into `foo/bar/test/ppp.uexp`<br>
+   `foo/bar/dds/d.dds` into `foo/bar/uasset/a.uasset`<br>
+   `foo/bar/b/ttt.dds` into `foo/bar/test/ppp.uasset`<br>
 
 2. Run `GUI.exe`.
 3. Drop the `.txt` onto the first textbox.<br>
