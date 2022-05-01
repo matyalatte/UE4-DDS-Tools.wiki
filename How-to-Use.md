@@ -9,7 +9,7 @@ On this page, I will introduce you to how to use them.
 You can inject dds into uasset.<br>
 The steps are as follows.
 1. Run `GUI.exe`.
-2. Drop `.uexp` onto the first textbox.
+2. Drop `.uasset` onto the first textbox.
 3. Drop `.dds` onto the second textbox.
 4. Drop a folder onto the last textbox.
 5. Select UE4 version from the dropdown at the lower left.
@@ -22,7 +22,7 @@ You can extract texture from uasset as dds.<br>
 The steps are as follows.
 1. Run `GUI.exe`.
 2. Select `Export as dds` from `Menu`.
-3. Drop `.uexp` onto the first textbox.
+3. Drop `.uasset` onto the first textbox.
 4. Drop a folder onto the second textbox.
 5. Select UE4 version from the dropdown at the lower left.
 6. Click on the `Export` button.
