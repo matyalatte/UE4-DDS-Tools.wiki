@@ -5,7 +5,7 @@ So you can use them with command line.
 python\python.exe src\main.py file [dds] [options]
 ```
 - `file`: Input file. The following formats are available.
-  - `.uexp`: Texture asset file. It will work in the same way if you put `.uasset` or `.ubulk`.
+  - `.uasset`: Texture asset file. It will work in the same way if you put `.uexp` or `.ubulk`.
   - `.dds`: DDS file.
   - `.txt`: File list for [the advanced usage](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Advanced-Usage)
   - folder: You can also input a folder for [the advanced usage](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Advanced-Usage)
@@ -23,6 +23,6 @@ python\python.exe src\main.py file [dds] [options]
 
 ## Example
 ```
-python/python.exe src/main.py color.uexp newcolor.dds --save_folder=./injected --verison=4.27
+python/python.exe src/main.py color.uasset newcolor.dds --save_folder=./injected --verison=4.27
 ```
-This command will inject `newcolor.dds` into `color.uexp` extracted from a UE4.27 game. Then, save the injected asset in `./injected`.<br>
+This command will inject `newcolor.dds` into `color.uasset` extracted from a UE4.27 game. Then, save the injected asset in `./injected`.<br>
