@@ -20,6 +20,8 @@ python\python.exe src\main.py file [dds] [options]
   - `remove_mipmaps`: Make the asset no mipmaps.
 - `--save_folder=*`: Output path
 - `--version=*`: UE4 version. 4.xx and ff7r are available.
+- `--export_as=*`: Texture format. dds, tga, bmp, jpg, png are available.
+- `--no_mipmaps`: Make output files no mipmap textures.
 
 ## Example
 ```
