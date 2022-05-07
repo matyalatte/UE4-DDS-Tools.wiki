@@ -1,33 +1,36 @@
 The UE4 DDS Tools has three features.
-- Inject any size DDS and any number of mipmaps.
-- Export assets as DDS.
+- Inject textures into assets.
+- Extract textures from assets.
 - Check the UE versions of assets.
 
 On this page, I will introduce you to how to use them.
 
 ## Injection
-You can inject dds into uasset.<br>
+You can inject texture files (.dds, .tga, .hdr, etc.)<br>
 The steps are as follows.
 1. Run `GUI.exe`.
 2. Drop `.uasset` onto the first textbox.
-3. Drop `.dds` onto the second textbox.
+3. Drop a texture file onto the second textbox.
 4. Drop a folder onto the last textbox.
 5. Select UE4 version from the dropdown at the lower left.
-6. Click on the `Inject` button.
+6. Check `no mipmaps` if you don't want to use mipmaps.
+7. Click on the `Inject` button.
 
-![inject](https://user-images.githubusercontent.com/69258547/162618489-eefba300-b40e-4e98-85ea-9694110839a4.png)
+![inject](https://user-images.githubusercontent.com/69258547/167239810-f64d61ae-fa19-478a-9e89-b10f03c6a5f7.png)
 
-## Export as DDS
+## Extraction
 You can extract texture from uasset as dds.<br>
 The steps are as follows.
 1. Run `GUI.exe`.
-2. Select `Export as dds` from `Menu`.
+2. Select `Export` from `Menu`.
 3. Drop `.uasset` onto the first textbox.
 4. Drop a folder onto the second textbox.
-5. Select UE4 version from the dropdown at the lower left.
-6. Click on the `Export` button.
+5. Select UE4 version.
+6. Select texture format from `Export as`.
+7. Check `no mipmaps` if you don't need mipmaps.
+8. Click on the `Export` button.
 
-![export](https://user-images.githubusercontent.com/69258547/163706546-30a54e97-a3e7-4d0e-8c2c-68c88c861514.png)
+![export](https://user-images.githubusercontent.com/69258547/167239949-b261df19-90fb-4106-aa17-1facabfb1ffd.png)
 
 ## Check Version
 You can check which versions are the same format as your assets.<br>
