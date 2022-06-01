@@ -9,11 +9,9 @@ python\python.exe src\main.py file [texture] [options]
   - `.dds`: DDS file.
   - `.txt`: File list for [the advanced usage](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Advanced-Usage)
   - folder: You can also input a folder for [the advanced usage](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Advanced-Usage)
-- `texture`: Texture file (dds, tga, hdr, etc.). 
-   If you specified 2 files for main.py, it will run injection with them no matter which mode you specify.
+- `texture`: Texture file for injection mode. (dds, tga, hdr, etc.)
 - `--mode=*`: The following modes are available.
-  - `copy_uasset`: Copy uasset to workspace. The copied assets will be used for inject mode.
-  - `inject`: Inject dds into the assets in workspace.
+  - `inject`: Inject dds into uasset. Default mode.
   - `export`: Extract dds from the asset.
   - `check`: Check the UE version of the asset
   - `parse`: Just parse files.
