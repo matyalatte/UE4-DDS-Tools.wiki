@@ -4,7 +4,6 @@ You can inject multiple assets at the same time.
 You can drop folders on the textbox in GUI.<br>
 But you need to rename dds images to the same name as the assets you want to mod.<br>
 <br>
-\* If there are the files have the same name, you can't use this method.<br>
 
 1. Put texture assets you want to mod in a folder.
 
