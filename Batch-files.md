@@ -9,8 +9,8 @@ Open `./src/config.json` with notepad and edit the version.<br>
 Some batch files are not included in the release package.<br>
 If you want to use them, download from [here](https://github.com/matyalatte/UE4-DDS-Tools/tree/main/bat).<br>
 
-- `_export_as_dds*.bat`<br>
-    Export texture assets as dds.<br>
+- `_export_as_tga*.bat`<br>
+    Export texture assets as .tga or .hdr.<br>
 
 - `_check_version*.bat`<br>
     Check the UE version of the asset.<br>
