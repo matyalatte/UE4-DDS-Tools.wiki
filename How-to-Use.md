@@ -1,4 +1,4 @@
-The UE4 DDS Tools has three features.
+UE4 DDS Tools has three features.
 - Inject textures into assets.
 - Extract textures from assets.
 - Check the UE versions of assets.
@@ -19,7 +19,7 @@ The steps are as follows.
 ![inject](https://user-images.githubusercontent.com/69258547/167239810-f64d61ae-fa19-478a-9e89-b10f03c6a5f7.png)
 
 ## Extraction
-You can extract texture from uasset as dds.<br>
+You can extract textures from uassets.<br>
 The steps are as follows.
 1. Run `GUI.exe`.
 2. Select `Export` from `Menu`.
@@ -33,7 +33,7 @@ The steps are as follows.
 ![export](https://user-images.githubusercontent.com/69258547/167239949-b261df19-90fb-4106-aa17-1facabfb1ffd.png)
 
 ## Check Version
-You can check which versions are the same format as your assets.<br>
+You can check which UE versions are the same format as your assets.<br>
 The steps are as follows.
 1. Run `GUI.exe`.
 2. Select `Check version` from `Menu`.
