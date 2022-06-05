@@ -5,32 +5,32 @@ You can drop folders on the textbox in GUI.<br>
 But you need to rename dds images to the same name as the assets you want to mod.<br>
 <br>
 
-1. Put texture assets you want to mod in a folder.
+1. Put assets you want to mod in a folder.
 
-2. Put dds images you want to inject in another folder.
+2. Put texture files you want to inject in another folder.
 
-3. Rename dds images to the same name as the assets.<br>
+3. Rename texture files to the same name as the assets.<br>
    e.g. If you want to inject `sample.dds` into `abc.uasset`, rename `sample.dds` to `abc.dds`.
 
 4. Run `GUI.exe`.
 5. Drop the asset folder onto the first textbox.<br>
-6. Drop the dds folder onto the second textbox.<br>
+6. Drop the texture folder onto the second textbox.<br>
 7. Drop a folder onto the last textbox.
-8. Select UE4 version from the dropdown at the lower left.
+8. Select UE4 version from the dropdown.
 9. Click on the `Inject` button.
 
 ### Method 2. Drop .txt
 You can specify files in a txt.<br>
-You don't need to rename dds but you need to make a file list.
+You don't need to rename files but you need to make a file list.
 
 1. Make a file list to specify files.<br>
    The format is as follows.
    ```
    folder path
    uasset
-   dds
+   texture file
    uasset
-   dds
+   texture file
     :
    ```
    For example,<br>
@@ -40,11 +40,11 @@ You don't need to rename dds but you need to make a file list.
    uasset/a.uasset
    dds/d.dds
    test/ppp.uasset
-   b/ttt.dds
+   b/ttt.tga
    ```
    then DDS tool will inject<br>
    `foo/bar/dds/d.dds` into `foo/bar/uasset/a.uasset`<br>
-   `foo/bar/b/ttt.dds` into `foo/bar/test/ppp.uasset`<br>
+   `foo/bar/b/ttt.tga` into `foo/bar/test/ppp.uasset`<br>
 
 2. Run `GUI.exe`.
 3. Drop the `.txt` onto the first textbox.<br>
