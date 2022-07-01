@@ -56,3 +56,11 @@ You can use command line to run the tool.<br>
 There are some batch files to run the tool via command line.
 Here is the list of batch files.<br>
 [Batch files · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Batch-files)
+
+## GUI Customization
+`GUI.exe` is a GUI wrapper to execute commands.<br>
+It will load `gui_definition.json` and build GUI from the definition.<br>
+So, you can easily customize it with notepad.<br>
+You can also use it for other CLI based tools.<br>
+See here for the details.<br>
+[matyalatte/Simple-Command-Runner: Simple GUI builder to execute commands.](https://github.com/matyalatte/Simple-Command-Runner)
