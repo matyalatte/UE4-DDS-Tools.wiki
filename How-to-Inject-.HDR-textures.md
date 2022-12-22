@@ -1,3 +1,7 @@
+
+> :warning: This is an old method. The tool supports `.hdr` now!  
+
+
 UE4 uses `BC6Hu` (not `BC6Hs`!) as the format for HDR textures.<br>
 But most texture tools do not support it.<br>
 The only confirmed method is the one introduced here.<br>
