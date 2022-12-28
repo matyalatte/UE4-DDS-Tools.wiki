@@ -6,8 +6,6 @@ Open `./src/config.json` with notepad and edit the version.<br>
 (You can also specify the version with `--version=` option in the batch files. It will overwrite the config.)
 
 ### List
-Some batch files are not included in the release package.<br>
-If you want to use them, download from [here](https://github.com/matyalatte/UE4-DDS-Tools/tree/main/bat).<br>
 
 - `_export_as_tga*.bat`<br>
     Export texture assets as .tga or .hdr.<br>
@@ -18,3 +16,6 @@ If you want to use them, download from [here](https://github.com/matyalatte/UE4-
 - `_parse*.bat`<br>
     Parse files.<br>
     You can check the format with this batch file.
+
+> Some batch files are not included in the release package.<br>
+> If you want to use them, download from [here](https://github.com/matyalatte/UE4-DDS-Tools/tree/main/bat).<br>
