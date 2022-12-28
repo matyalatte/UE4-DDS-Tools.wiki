@@ -29,11 +29,16 @@ If you are using Ubuntu, you should check `Allow executing file as program`. (Pr
 
 ## 6. Download Texconv
 
-Download `TexconvCustomDLL-v0.2.1-*.tar.bz2` from [here](https://github.com/matyalatte/Texconv-Custom-DLL/releases/tag/v0.2.1).  
-Then, copy the shared library (`libtexconv.*`) to `UE4-DDS-Tools-main\src`.  
+Download `blender_dds_addon_v0.1.3_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.1.3).  
+Then, copy the shared library (`blender_dds_addon/libtexconv.*`) to `UE4-DDS-Tools-main\src`.  
 
 ## 7. Done!
 
 Run `SimpleCommandRunner`.  
 It'll show the same GUI as the Windows version.  
+
+> If you get a `macOS cannot verify that this app is free from malware` warning, you should allow Mac to open the file.  
+> You can find tons of websites that explain how to fix it.  
+
 ![Ubuntu](https://user-images.githubusercontent.com/69258547/209810751-a7307192-b0b9-4f12-bbc9-af663eb33296.png)
+![mac](https://user-images.githubusercontent.com/69258547/209817151-67b43943-a6fb-4271-aadf-a27dfb7aba74.png)
