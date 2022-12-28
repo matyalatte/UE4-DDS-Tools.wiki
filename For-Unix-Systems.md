@@ -44,3 +44,10 @@ It'll show the same GUI as the Windows version.
 
 ![Ubuntu](https://user-images.githubusercontent.com/69258547/209810751-a7307192-b0b9-4f12-bbc9-af663eb33296.png)
 ![mac](https://user-images.githubusercontent.com/69258547/209817151-67b43943-a6fb-4271-aadf-a27dfb7aba74.png)
+
+## Notes
+
+Please note that the Unix versions have some limitations.
+
+- `.png`, `.jpg`, and `.bmp` are unavailable.
+- BC6 and BC7 compression will take tons of times because the Unix builds can't use GPU.
