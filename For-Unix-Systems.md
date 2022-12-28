@@ -34,7 +34,12 @@ Download `blender_dds_addon_v0.1.3_*.zip` from [here](https://github.com/matyala
 Then, copy the shared library (`blender_dds_addon/libtexconv.*`) to `UE4-DDS-Tools-main\src`.  
 It's a Unix build for the DDS converter.  
 
-## 7. Done!
+## 7. Install Python3.x
+
+Unix versions will use `python3` to run python scripts.  
+Install it if you don't have.    
+
+## 8. Done!
 
 Run `SimpleCommandRunner`.  
 It'll show the same GUI as the Windows version.  
