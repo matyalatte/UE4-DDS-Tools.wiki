@@ -1,26 +1,24 @@
-UE4 DDS Tools has three features.
-- Inject textures into assets.
-- Extract textures from assets.
-- Check the UE versions of assets.
-
-On this page, I will introduce you to how to use them.
-
 ## Injection
-You can inject texture files (.dds, .tga, .hdr, etc.)<br>
-The steps are as follows.
+
+You can inject texture files (.dds, .tga, .hdr, etc.)  
+The steps are as follows.  
+
 1. Run `GUI.exe`.
 2. Drop `.uasset` onto the first textbox.
 3. Drop a texture file onto the second textbox.
 4. Drop a folder onto the last textbox.
 5. Select UE4 version from the dropdown at the lower left.
 6. Check `no mipmaps` if you don't want to use mipmaps.
-7. Click on the `Inject` button.
+7. Check `force uncompressed` if you don't want to compress textures.
+8. Click on the `Inject` button.
 
-![inject](https://user-images.githubusercontent.com/69258547/167239810-f64d61ae-fa19-478a-9e89-b10f03c6a5f7.png)
+![Inject](https://user-images.githubusercontent.com/69258547/209810160-1bd705af-e2f6-4df4-94be-d9f1b20b12ee.png)
 
 ## Extraction
-You can extract textures from uassets.<br>
-The steps are as follows.
+
+You can extract textures from uassets.  
+The steps are as follows.  
+
 1. Run `GUI.exe`.
 2. Select `Export` from `Menu`.
 3. Drop `.uasset` onto the first textbox.
@@ -44,23 +42,34 @@ The steps are as follows.
 
 
 ## Advanced Usage
-You can inject multiple assets at the same time.<br>
-See here for the details.<br>
+
+You can run the tool for multiple files at the same time.  
+See here for the details.  
 [Advanced Usage · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-tools/wiki/Advanced-Usage)
 
 ## Command Line Usage
-You can use command line to run the tool.<br>
+
+You can use command line to run the tool.  
 [Command Line Usage · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-tools/wiki/Command-Line-Usage)
 
 ## Batch Files
-There are some batch files to run the tool via command line.
-Here is the list of batch files.<br>
+
+There are some batch files to run the tool via command line.  
+Here is the list of batch files.  
 [Batch files · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Batch-files)
 
 ## GUI Customization
-`GUI.exe` is a GUI wrapper to execute commands.<br>
-It will load `gui_definition.json` and build GUI from the definition.<br>
-So, you can easily customize it with notepad.<br>
-You can also use it for other CLI based tools.<br>
-See here for the details.<br>
+
+`GUI.exe` is a GUI wrapper to execute commands.  
+It will load `gui_definition.json` and build GUI from the definition.  
+So, you can easily customize it with notepad.  
+You can also use it for other CLI based tools.  
+See here for the details.  
 [matyalatte/Simple-Command-Runner: Simple GUI builder to execute commands.](https://github.com/matyalatte/Simple-Command-Runner)
+
+## Run on Unix
+You can use the tool on MacOS and Ubuntu.  
+See here for the details.  
+[For Unix Systems · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-Tools/wiki/For-Unix-Systems)  
+
+![Ubuntu](https://user-images.githubusercontent.com/69258547/209810751-a7307192-b0b9-4f12-bbc9-af663eb33296.png)
