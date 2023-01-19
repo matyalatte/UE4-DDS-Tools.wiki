@@ -75,7 +75,7 @@ See here for the details.
 [matyalatte/Simple-Command-Runner: Simple GUI builder to execute commands.](https://github.com/matyalatte/Simple-Command-Runner)
 
 ## Run on Unix
-You can use the tool on MacOS and Ubuntu.  
+You can use the tool on macOS and Ubuntu.  
 See here for the details.  
 [For Unix Systems · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-Tools/wiki/For-Unix-Systems)  
 
