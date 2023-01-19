@@ -1,19 +1,3 @@
-## Injection
-
-You can inject texture files (.dds, .tga, .hdr, etc.)  
-The steps are as follows.  
-
-1. Run `GUI.exe`.
-2. Drop `.uasset` onto the first textbox.
-3. Drop a texture file onto the second textbox.
-4. Drop a folder onto the last textbox.
-5. Select UE4 version from the dropdown at the lower left.
-6. Check `no mipmaps` if you don't want to use mipmaps.
-7. Check `force uncompressed` if you don't want to compress textures.
-8. Click on the `Inject` button.
-
-![Inject](https://user-images.githubusercontent.com/69258547/209810160-1bd705af-e2f6-4df4-94be-d9f1b20b12ee.png)
-
 ## Extraction
 
 You can extract textures from uassets.  
@@ -29,6 +13,29 @@ The steps are as follows.
 8. Click on the `Export` button.
 
 ![export](https://user-images.githubusercontent.com/69258547/167239949-b261df19-90fb-4106-aa17-1facabfb1ffd.png)
+
+> If a .uasset has multiple textures, they will be exported as multiple files with their indices.  
+> (e.g. If `image.uasset` has 10 textures, `image.0.tga` ~ `image.9.tga` will be generated.)  
+
+## Injection
+
+You can inject texture files (.dds, .tga, .hdr, etc.)  
+The steps are as follows.  
+
+1. Run `GUI.exe`.
+2. Drop `.uasset` onto the first textbox.
+3. Drop a texture file onto the second textbox.
+4. Drop a folder onto the last textbox.
+5. Select UE version from the dropdown at the lower left.
+6. Check `no mipmaps` if you don't want to use mipmaps.
+7. Check `force uncompressed` if you don't want to compress textures.
+8. Click on the `Inject` button.
+
+![Inject](https://user-images.githubusercontent.com/69258547/209810160-1bd705af-e2f6-4df4-94be-d9f1b20b12ee.png)
+
+> If a .uasset has multiple textures, specify the first indexed image as a texture file.  
+> (e.g. If you want to inject `image.0.tga` ~ `image.9.tga` to `image.uasset`, drop `image.0.tga` onto the second textbox.)  
+
 
 ## Check Version
 You can check which UE versions are the same format as your assets.<br>
