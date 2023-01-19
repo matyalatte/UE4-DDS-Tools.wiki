@@ -1,4 +1,4 @@
-You can use the tool on MacOS (10.15 or later) and Ubuntu (20.04 or later).  
+You can use the tool on macOS (10.15 or later) and Ubuntu (20.04 or later).  
 The steps are as follows.  
 
 ## 1. Download the git repository
@@ -28,10 +28,10 @@ It's a Unix build for `GUI.exe`.
 If you are using Ubuntu, you should check `Allow executing file as program`. (Properties->Permissions->Execute)  
 ![CloudNotDisplay](https://user-images.githubusercontent.com/69258547/189526464-cd62887b-62b1-4071-ae38-a7ab73600bbf.png)  
 
-## 6. Download Texconv
+## 6. Download Shared Library (Texconv)
 
-Download `blender_dds_addon_v0.1.3_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.1.3).  
-Then, copy the shared library (`blender_dds_addon/libtexconv.*`) to `UE4-DDS-Tools-main\src`.  
+Download `blender_dds_addon_v0.2.0_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.2.0).  
+Then, copy the shared library (`blender_dds_addon/directx/libtexconv.*`) to `UE4-DDS-Tools-main\src\directx`.  
 It's a Unix build for the DDS converter.  
 
 ## 7. Install Python3.x
