@@ -19,7 +19,7 @@ The json file is the gui definition for unix builds.
 
 ## 4. Download Simple Command Runner
 
-Download `SimpleCommandRunner-v0.2.1-*.tar.bz2` from [here](https://github.com/matyalatte/Simple-Command-Runner/releases/tag/v0.2.1).  
+Download `SimpleCommandRunner-v0.2.2-*.tar.bz2` from [here](https://github.com/matyalatte/Simple-Command-Runner/releases/tag/v0.2.2).  
 Then, copy the executable (`SimpleCommandRunner`) to `UE4-DDS-Tools-main`.  
 It's a Unix build for `GUI.exe`.  
 
@@ -30,7 +30,7 @@ If you are using Ubuntu, you should check `Allow executing file as program`. (Pr
 
 ## 6. Download Shared Library (Texconv)
 
-Download `blender_dds_addon_v0.2.0_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.2.0).  
+Download `blender_dds_addon_v0.2.1_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.2.1).  
 Then, copy the shared library (`blender_dds_addon/directx/libtexconv.*`) to `UE4-DDS-Tools-main\src\directx`.  
 It's a Unix build for the DDS converter.  
 
