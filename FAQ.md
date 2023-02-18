@@ -2,7 +2,10 @@
 
 Open gui_definition.json and replace `python\\python.exe` with `python`, `python3`, etc.<br>
 You can remove the `./python` folder if you installed python in your PC.<br>
-But I only tested with python3.9. It may not work for other versions.
+But I only tested with python3.9. It may not work with other versions.
+
+> At least, the tool will use type hints.  
+> It's a feature added at version 3.5.
 
 ## Got `Mipmaps should have power of 2 as...`
 
