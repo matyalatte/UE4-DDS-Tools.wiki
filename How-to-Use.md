@@ -1,3 +1,6 @@
+> This is a manual for GUI users.
+> See [here](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Batch-files) if you will use batch files.  
+
 ## Extraction
 
 You can extract textures from uassets.  
@@ -48,22 +51,17 @@ The steps are as follows.
 ![check](https://user-images.githubusercontent.com/69258547/163706653-4532d545-328d-49b3-ad5d-e8505c27eeb5.png)
 
 
-## Advanced Usage
+## Folder Injection
 
-You can run the tool for multiple files at the same time.  
+You can use folder paths as arguments.  
+The tool will search the folders recursively, and run the operations for the found assets.  
 See here for the details.  
-[Advanced Usage · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-tools/wiki/Advanced-Usage)
+[Folder Injection · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-tools/wiki/Folder-Injection)
 
 ## Command Line Usage
 
 You can use command line to run the tool.  
 [Command Line Usage · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-tools/wiki/Command-Line-Usage)
-
-## Batch Files
-
-There are some batch files to run the tool via command line.  
-Here is the list of batch files.  
-[Batch files · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Batch-files)
 
 ## GUI Customization
 
