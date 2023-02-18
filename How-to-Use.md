@@ -10,7 +10,7 @@ The steps are as follows.
 2. Select `Export` from `Menu`.
 3. Drop `.uasset` onto the first textbox.
 4. Drop a folder onto the second textbox.
-5. Select UE4 version.
+5. Select UE version.
 6. Select texture format from `Export as`.
 7. Check `no mipmaps` if you don't need mipmaps.
 8. Click on the `Export` button.
