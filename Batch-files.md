@@ -22,13 +22,18 @@ And it'll save the input path for injection.
 > If a .uasset has multiple textures, they will be exported as multiple files with their indices.  
 > (e.g. If `image.uasset` has 10 textures, `image.0.tga` ~ `image.9.tga` will be generated.)  
 
+## Set Asset Path
+
+Drop `.uasset` onto `_2_set_asset_path.bat`.  
+It'll save the input path for injection.  
+
+> You can skip this step if you will use the same path as `_1_export_as_tga.bat`.  
+
 ## Injection
 
 Drop an image file onto `_3_inject.bat`.  
 It'll inject the image to the saved uasset path.  
 Injected asset will be saved in `./injected`.  
-
-> If you want to change the asset path, drop `.uasset` to `_2_set_asset_path.bat`.  
 
 > If a .uasset has multiple textures, drop the first indexed image.  
 > (e.g. If you want to inject `image.0.tga` ~ `image.9.tga` to `image.uasset`, drop `image.0.tga` onto the batch file.)  
