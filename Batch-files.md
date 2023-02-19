@@ -54,3 +54,9 @@ It will copy only texture assets to `./copied`.
 
 Drop `.uasset` onto `_parse.bat`.  
 You can see parsed info (e.g. name maps, object classes, etc.)  
+
+## Command Line Usage
+
+You can add some options (like `--no_mipmaps`) to the batch files.  
+See here for the details.  
+[Command Line Usage · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-tools/wiki/Command-Line-Usage)  
