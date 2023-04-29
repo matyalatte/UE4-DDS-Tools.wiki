@@ -29,6 +29,7 @@ python\python.exe src\main.py file [texture] [options]
 - `--skip_non_texture`: No errors for non-texture assets.
 - `--image_filter`: Image filter for mip generation. `point`, `linear`, and `cubic` are available.  
 - `--save_detected_version`: Save detected version to src/config.json. This is an option for check mode.
+- `--max_workers`: The number of workers for multiprocessing. Default is the number of processors on the machine.  
 
 ## Example
 
@@ -38,7 +39,7 @@ python\python.exe src\main.py file [texture] [options]
 python/python.exe src/main.py color.uasset newcolor.dds --save_folder=./injected --verison=4.27
 ```
 This command will inject `newcolor.dds` into `color.uasset` extracted from a UE4.27 game.  
-Then, it'Ll save the injected asset in `./injected`.  
+Then, it'll save the injected asset in `./injected`.  
 
 ### Extraction
 
