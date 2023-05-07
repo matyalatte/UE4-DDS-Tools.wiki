@@ -19,7 +19,7 @@ The json file is the gui definition for unix builds.
 
 ## 4. Download Simple Command Runner
 
-Download `SimpleCommandRunner-v0.3.0-*.tar.bz2` from [here](https://github.com/matyalatte/Simple-Command-Runner/releases/tag/v0.3.0).  
+Download `SimpleCommandRunner-v0.3.1-*.tar.bz2` from [here](https://github.com/matyalatte/Simple-Command-Runner/releases/tag/v0.3.1).  
 Then, copy the executable (`SimpleCommandRunner`) to `UE4-DDS-Tools-main`.  
 It's a Unix build for `GUI.exe`.  
 
