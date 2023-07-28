@@ -1,16 +1,17 @@
 ## Is it possible to use installed python with GUI?
 
-Open gui_definition.json and replace `python\\python.exe` with `python`, `python3`, etc.<br>
-You can remove the `./python` folder if you installed python in your PC.<br>
-But I only tested with python3.9. It may not work with other versions.
+Open `gui_definition.json` or batch files.  
+Then, replace all `python\\python.exe` with `python`, `python3`, etc.  
+You can remove the `./python` folder if you installed python in your PC.  
+But I only tested with python3.10. It may not work with other versions.  
 
-> At least, the tool will use type hints.  
-> It's a feature added at version 3.5.
+> At least, the tool will use the match-case statements.  
+> It's a feature added at 3.10.
 
 ## Got `Mipmaps should have power of 2 as...`
 
-Change its width and height to power of 2.<br>
-Or export dds without mipmaps.
+Change its width and height to power of 2.  
+Or use the `no_mipmaps` option.  
 
 ## I can mod textures just by swapping their DDS data. But this tool seems to do more complicated things.
 
