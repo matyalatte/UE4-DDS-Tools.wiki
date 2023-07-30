@@ -1,43 +1,39 @@
 You can use the tool on macOS (10.15 or later) and Ubuntu (20.04 or later).  
 The steps are as follows.  
 
-## 1. Download the git repository
+## 1. Download the Windows version.
 
-Download the git repository as a zip file. (Code -> Local -> Dowload ZIP)  
-And unzip it.  
-![zip](https://user-images.githubusercontent.com/69258547/209812418-6b6f6447-5311-41c5-b149-1a963b0e0bd5.png)
+Download `UE4-DDS-Tools-*-GUI.zip` from [the release page](https://github.com/matyalatte/UE4-DDS-Tools/releases).  
 
 ## 2. Remove unnecessary files
 
-Open `UE4-DDS-Tools-main`.  
-Then, remove `.github`, `bat`, `external`, `.gitignore`, `.gitmodules`, and `gui_definition.json`.  
+Unzip `UE4-DDS-Tools-*-GUI.zip`.  
+Then, remove `./python` and `./GUI.exe`.  
 
-## 3. Rename .json file
+## 3. Download Simple Command Runner
 
-Rename `gui_definition_unix.json` to `gui_definition.json`.  
-The json file is the gui definition for unix builds.  
-
-## 4. Download Simple Command Runner
-
-Download `SimpleCommandRunner-v0.3.1-*.tar.bz2` from [here](https://github.com/matyalatte/Simple-Command-Runner/releases/tag/v0.3.1).  
-Then, copy the executable (`SimpleCommandRunner`) to `UE4-DDS-Tools-main`.  
+Download `SimpleCommandRunner-v0.5.1-*.tar.bz2` from [here](https://github.com/matyalatte/Simple-Command-Runner/releases/tag/v0.5.1).  
+Then, copy the executable (`SimpleCommandRunner`) to the tool's directory.  
 It's a Unix build for `GUI.exe`.  
 
-## 5. Allow executing file as program (for Ubuntu)
+## 4. Allow executing file as program (for Ubuntu)
 
 If you are using Ubuntu, you should check `Allow executing file as program`. (Properties->Permissions->Execute)  
 ![CloudNotDisplay](https://user-images.githubusercontent.com/69258547/189526464-cd62887b-62b1-4071-ae38-a7ab73600bbf.png)  
 
-## 6. Download Shared Library (Texconv)
+## 5. Download Shared Library (Texconv)
 
-Download `blender_dds_addon_v0.3.1_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.3.1).  
-Then, copy the shared library (`blender_dds_addon/directx/libtexconv.*`) to `UE4-DDS-Tools-main\src\directx`.  
+Download `blender_dds_addon_v0.3.2_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.3.2).  
+Then, copy the shared library (`blender_dds_addon/directx/libtexconv.*`) to `./src/directx`.  
 It's a Unix build for the DDS converter.  
 
-## 7. Install Python3.x
+## 6. Install Python3.10 or later
 
 Unix versions will use `python3` to run python scripts.  
-Install it if you don't have.    
+Install it if you don't have.  
+
+> Your machine might use an old python version even if you installed python3.10.  
+> If so, you should replace all `python3` with `python3.10` in `gui_definition.json`.
 
 ## 8. Done!
 
