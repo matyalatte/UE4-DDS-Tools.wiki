@@ -21,7 +21,7 @@ It's a Unix build for `GUI.exe`.
 If you are using Ubuntu, you should check `Allow executing file as program`. (Properties->Permissions->Execute)  
 ![CloudNotDisplay](https://user-images.githubusercontent.com/69258547/189526464-cd62887b-62b1-4071-ae38-a7ab73600bbf.png)  
 
-## 5. Download Shared Library (Texconv)
+## 5. Download DDS converter (Texconv)
 
 Download `blender_dds_addon_v0.3.2_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.3.2).  
 Then, copy the shared library (`blender_dds_addon/directx/libtexconv.*`) to `./src/directx`.  
@@ -32,7 +32,7 @@ It's a Unix build for the DDS converter.
 Unix versions will use `python3` to run python scripts.  
 Install it if you don't have.  
 
-> Your machine might use an old python version even if you installed python3.10.  
+> Your machine might use an old version of python even if you installed python3.10.  
 > If so, you should replace all `python3` with `python3.10` in `gui_definition.json`.
 
 ## 8. Done!
