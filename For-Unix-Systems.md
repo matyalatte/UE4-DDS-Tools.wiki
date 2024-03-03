@@ -10,9 +10,9 @@ Download `UE4-DDS-Tools-*-GUI.zip` from [the release page](https://github.com/ma
 Unzip `UE4-DDS-Tools-*-GUI.zip`.  
 Then, remove `./python` and `./GUI.exe`.  
 
-## 3. Download Simple Command Runner
+## 3. Download Tuw
 
-Download `SimpleCommandRunner-v0.5.1-*.tar.bz2` from [here](https://github.com/matyalatte/Simple-Command-Runner/releases/tag/v0.5.1).  
+Download `Tuw-v0.6.3-*.tar.bz2` from [here](https://github.com/matyalatte/tuw/releases/tag/v0.6.3).  
 Then, copy the executable (`SimpleCommandRunner`) to the tool's directory.  
 It's a Unix build for `GUI.exe`.  
 
