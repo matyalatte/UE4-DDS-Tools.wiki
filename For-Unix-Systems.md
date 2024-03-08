@@ -13,7 +13,7 @@ Then, remove `./python` and `./GUI.exe`.
 ## 3. Download Tuw
 
 Download `Tuw-v0.6.3-*.tar.bz2` from [here](https://github.com/matyalatte/tuw/releases/tag/v0.6.3).  
-Then, copy the executable (`SimpleCommandRunner`) to the tool's directory.  
+Then, copy the executable (`Tuw`) to the tool's directory.  
 It's a Unix build for `GUI.exe`.  
 
 ## 4. Allow executing file as program (for Ubuntu)
