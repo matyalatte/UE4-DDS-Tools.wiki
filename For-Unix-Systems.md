@@ -37,7 +37,7 @@ Install it if you don't have.
 
 ## 8. Done!
 
-Run `SimpleCommandRunner`.  
+Run `Tuw`.  
 It'll show the same GUI as the Windows version.  
 
 > If you get a `macOS cannot verify that this app is free from malware` warning, you should allow Mac to open the file.  
