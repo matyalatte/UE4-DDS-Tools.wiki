@@ -21,7 +21,7 @@ python\python.exe src\main.py file [texture] [options]
   - `remove_mipmaps`: Make the asset no mipmaps.
   - `copy`: Copy only texture assets.
 - `--save_folder=*`: Output path
-- `--version=*`: UE version. 4.0 ~ 4.27, 5.0 ~ 5.1, ff7r, and borderlands3 are available.
+- `--version=*`: UE version. 4.0 ~ 4.27, 5.0 ~ 5.4, ff7r, and borderlands3 are available.
 - `--export_as=*`: Texture format. dds, tga, bmp, jpg, png are available.
 - `--convert_to=*`: Format for convert mode. tga, hdr, bmp, jpg, png, and DXGI formats (e.g. BC1_UNORM) are available.
 - `--no_mipmaps`: Make output files no mipmap textures.
@@ -31,7 +31,7 @@ python\python.exe src\main.py file [texture] [options]
 - `--save_detected_version`: Save detected version to src/config.json. This is an option for check mode.
 - `--max_workers`: The number of workers for multiprocessing. Default is the number of processors on the machine.  
 
-## Example
+## Examples
 
 ### Injection
 
