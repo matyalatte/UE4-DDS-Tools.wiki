@@ -1,5 +1,9 @@
-You can use the tool on macOS (10.15 or later) and Ubuntu (20.04 or later).  
-The steps are as follows.  
+You can use the tool on macOS and Linux.  
+
+## 0. Supported Platforms
+
+- macOS 10.15 or later.
+- Linux with GLIBC 2.27 and GLIBCXX 3.4.26 (or later versions of the libraries.)
 
 ## 1. Download the Windows version.
 
@@ -12,7 +16,7 @@ Then, remove `./python` and `./GUI.exe`.
 
 ## 3. Download Tuw
 
-Download `Tuw-v0.6.3-*.tar.bz2` from [here](https://github.com/matyalatte/tuw/releases/tag/v0.6.3).  
+Download `Tuw-v0.6.4-*.tar.bz2` from [here](https://github.com/matyalatte/tuw/releases/tag/v0.6.4).  
 Then, copy the executable (`Tuw`) to the tool's directory.  
 It's a Unix build for `GUI.exe`.  
 
@@ -23,7 +27,7 @@ If you are using Ubuntu, you should check `Allow executing file as program`. (Pr
 
 ## 5. Download DDS converter (Texconv)
 
-Download `blender_dds_addon_v0.3.2_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.3.2).  
+Download `blender_dds_addon_v0.4.0_*.zip` from [here](https://github.com/matyalatte/Blender-DDS-Addon/releases/tag/v0.4.0).  
 Then, copy the shared library (`blender_dds_addon/directx/libtexconv.*`) to `./src/directx`.  
 It's a Unix build for the DDS converter.  
 
