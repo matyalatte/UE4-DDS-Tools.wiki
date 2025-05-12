@@ -1,11 +1,11 @@
-The tool will use python scripts.<br>
+UE4-DDS-Tools uses python scripts internally.<br>
 So you can use them with command line.
 
 ```
 python\python.exe src\main.py file [texture] [options]
 ```
 - `file`: Input file. The following formats are available.
-  - `.uasset`: Texture asset file. It will work in the same way if you put `.uexp` or `.ubulk`.
+  - `.uasset`: Texture asset file. It works in the same way if you put `.uexp` or `.ubulk`.
   - `.dds`: DDS file.
   - `.txt`: Use the first line as an input path.
   - texture files (`.png`, `.jpg`, etc): Texture file for convert mode.
@@ -38,8 +38,8 @@ python\python.exe src\main.py file [texture] [options]
 ```
 python/python.exe src/main.py color.uasset newcolor.dds --save_folder=./injected --verison=4.27
 ```
-This command will inject `newcolor.dds` into `color.uasset` extracted from a UE4.27 game.  
-Then, it'll save the injected asset in `./injected`.  
+This command injects `newcolor.dds` into `color.uasset` extracted from a UE4.27 game.  
+And it saves the injected asset in `./injected`.  
 
 ### Extraction
 
@@ -47,8 +47,8 @@ Then, it'll save the injected asset in `./injected`.
 python/python.exe src/main.py normalmap.uasset --mode=export --save_folder=./exported --verison=4.20 --export_as=png
 ```
 
-This command will extract a texture from `normalmap.uasset` (that extracted from a UE4.20 game).  
-Then, it'll save the texture in `./exported` as a png file.  
+This command extracts a texture from `normalmap.uasset` (that extracted from a UE4.20 game).  
+And it saves the texture in `./exported` as a png file.  
 
 ### Conversion
 
@@ -56,5 +56,5 @@ Then, it'll save the texture in `./exported` as a png file.
 python/python.exe src/main.py sample.png --mode=convert --save_folder=./converted --convert_to=bmp
 ```
 
-This command will convert sample.png to a bmp file.  
-Then, it'll save the file in `./converted`.
+This command converts `sample.png` to a bmp file.  
+And it saves the file in `./converted`.
