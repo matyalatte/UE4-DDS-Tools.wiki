@@ -1,6 +1,6 @@
 > [!Note]
 > This is a manual for GUI users.
-> See [here](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Batch-files) if you will use batch files.  
+> See [here](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Batch-files) if you use batch files.  
 
 ## Extraction
 
