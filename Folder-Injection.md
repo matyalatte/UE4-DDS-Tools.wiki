@@ -1,5 +1,5 @@
 You can use folder paths as arguments.  
-The tool will search the folders recursively, and run the operations for the found assets.  
+UE4-DDS-Tools searches the folders recursively, and run the operations for the found assets.  
 
 ## Steps
 
@@ -16,7 +16,8 @@ The tool will search the folders recursively, and run the operations for the fou
 7. Select UE version from the dropdown.
 8. Click on the `Inject` button.
 
-> If you will use batch files, use `_2_set_asset_path.bat` for the step 5, and `_3_inject.bat` for the step 6.  
+> [!Note]
+> If you use batch files, use `_2_set_asset_path.bat` for the step 5, and `_3_inject.bat` for the step 6.  
 
 ## Example
 
