@@ -1,4 +1,4 @@
-You can use the tool on macOS and Linux.  
+You can use UE4-DDS-Tools on macOS and Linux.  
 
 ## 0. Supported Platforms
 
@@ -36,6 +36,7 @@ It's a Unix build for the DDS converter.
 Unix versions will use `python3` to run python scripts.  
 Install it if you don't have.  
 
+> [!Note]
 > Your machine might use an old version of python even if you installed python3.10.  
 > If so, you should replace all `python3` with `python3.10` in `gui_definition.json`.
 
@@ -44,6 +45,7 @@ Install it if you don't have.
 Run `Tuw`.  
 It'll show the same GUI as the Windows version.  
 
+> [!Note]
 > If you get a `macOS cannot verify that this app is free from malware` warning, you should allow Mac to open the file.  
 > You can find tons of websites that explain how to fix it.  
 
