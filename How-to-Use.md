@@ -1,3 +1,4 @@
+> [!Note]
 > This is a manual for GUI users.
 > See [here](https://github.com/matyalatte/UE4-DDS-Tools/wiki/Batch-files) if you will use batch files.  
 
@@ -8,7 +9,7 @@ The steps are as follows.
 
 1. Run `GUI.exe`.
 2. Select `Export` from `Menu`.
-3. Drop `.uasset` onto the first textbox.
+3. Drop `.uasset` (or a folder) onto the first textbox.
 4. Drop a folder onto the second textbox.
 5. Select UE version.
 6. Select texture format from `Export as`.
@@ -17,7 +18,8 @@ The steps are as follows.
 
 ![export](https://user-images.githubusercontent.com/69258547/167239949-b261df19-90fb-4106-aa17-1facabfb1ffd.png)
 
-> If a .uasset has multiple textures, they will be exported as multiple files with their indices.  
+> [!Note]
+> If a .uasset has multiple textures, they will be exported as multiple files with indices.  
 > (e.g. If `image.uasset` has 10 textures, `image.0.tga` ~ `image.9.tga` will be generated.)  
 
 ## Injection
@@ -26,8 +28,8 @@ You can inject texture files (.dds, .tga, .hdr, etc.)
 The steps are as follows.  
 
 1. Run `GUI.exe`.
-2. Drop `.uasset` onto the first textbox.
-3. Drop a texture file onto the second textbox.
+2. Drop `.uasset` (or a folder) onto the first textbox.
+3. Drop a texture file (or a folder) onto the second textbox.
 4. Drop a folder onto the last textbox.
 5. Select UE version from the dropdown at the lower left.
 6. Check `no mipmaps` if you don't want to use mipmaps.
@@ -36,6 +38,7 @@ The steps are as follows.
 
 ![Inject](https://user-images.githubusercontent.com/69258547/209810160-1bd705af-e2f6-4df4-94be-d9f1b20b12ee.png)
 
+> [!Note]
 > If a .uasset has multiple textures, specify the first indexed image as a texture file.  
 > (e.g. If you want to inject `image.0.tga` ~ `image.9.tga` to `image.uasset`, drop `image.0.tga` onto the second textbox.)  
 
@@ -54,7 +57,7 @@ The steps are as follows.
 ## Folder Injection
 
 You can use folder paths as arguments.  
-The tool will search the folders recursively, and run the operations for the found assets.  
+UE4-DDS-Tools searches the folders recursively, and run the operations for the found assets.  
 See here for the details.  
 [Folder Injection · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-tools/wiki/Folder-Injection)
 
@@ -66,14 +69,13 @@ You can use command line to run the tool.
 ## GUI Customization
 
 `GUI.exe` is a GUI wrapper to execute commands.  
-It will load `gui_definition.json` and build GUI from the definition.  
-So, you can easily customize it with notepad.  
-You can also use it for other CLI based tools.  
+It reads `gui_definition.json` and builds GUI from the definition.  
+So, you can easily customize it with notepad to use it for other CLI based tools.  
 See here for the details.  
 [matyalatte/Simple-Command-Runner: Simple GUI builder to execute commands.](https://github.com/matyalatte/Simple-Command-Runner)
 
 ## Run on Unix
-You can use the tool on macOS and Ubuntu.  
+You can use UE4-DDS-Tools on macOS and Ubuntu.  
 See here for the details.  
 [For Unix Systems · matyalatte/UE4-DDS-tools Wiki](https://github.com/matyalatte/UE4-DDS-Tools/wiki/For-Unix-Systems)  
 
