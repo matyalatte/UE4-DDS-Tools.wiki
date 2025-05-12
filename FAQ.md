@@ -5,6 +5,7 @@ Then, replace all `python\\python.exe` with `python`, `python3`, etc.
 You can remove the `./python` folder if you installed python in your PC.  
 But I only tested with python3.10. It may not work with other versions.  
 
+> [!Note]
 > At least, the tool will use the match-case statements.  
 > It's a feature added at 3.10.
 
