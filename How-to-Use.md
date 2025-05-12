@@ -72,7 +72,7 @@ You can use command line to run the tool.
 It reads `gui_definition.json` and builds GUI from the definition.  
 So, you can easily customize it with notepad to use it for other CLI based tools.  
 See here for the details.  
-[matyalatte/Simple-Command-Runner: Simple GUI builder to execute commands.](https://github.com/matyalatte/Simple-Command-Runner)
+[matyalatte/tuw: Tiny GUI wrapper for command-line tools](https://github.com/matyalatte/tuw)
 
 ## Run on Unix
 You can use UE4-DDS-Tools on macOS and Ubuntu.  
